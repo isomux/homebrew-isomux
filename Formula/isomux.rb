@@ -3,24 +3,24 @@
 class Isomux < Formula
   desc "Office for AI coding agents: Claude Code, Codex and OpenCode"
   homepage "https://isomux.com"
-  url "https://github.com/nmamano/isomux/archive/refs/tags/v2026.12.19.tar.gz"
-  sha256 "bab9b2341222f21613c8c83c17157ab1d6f044527fbf429a020297871177e975"
+  url "https://github.com/nmamano/isomux/archive/refs/tags/v2026.12.21.tar.gz"
+  sha256 "6006f86902cb732103d00a450e37a83bf2f8cef4c97c594724addb081add27eb"
   license "BUSL-1.1"
 
   # The release tag's commit. The office reports it with the version.
-  COMMIT = "158545fa46df7a5906a4e0fb93e591df63015914".freeze
+  COMMIT = "bc32b39c01440b64d8a9e078659c167ff11cae27".freeze
 
   depends_on :macos
 
   # The bun version the release pins in package.json (packageManager).
   resource "bun" do
     on_arm do
-      url "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-darwin-aarch64.zip"
-      sha256 "c240d7f0ccb90c263a849fcdb09b7ee62630d921348ed6aafda86b9d577bc510"
+      url "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip"
+      sha256 "f194c2c97c18cf3b1e55b5be86bcc6f31d8fb614e196da266986df44027e6e67"
     end
     on_intel do
-      url "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-darwin-x64.zip"
-      sha256 "50a3491f73abc2fe81673171a85762d3bc2cc1680ccecadd983de99adf77977e"
+      url "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64.zip"
+      sha256 "02fc11bf84ae4fc0ff8b63e744f4e25599a277109e144f65b0e2f491bc9e29d5"
     end
   end
 
