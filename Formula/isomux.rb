@@ -3,12 +3,12 @@
 class Isomux < Formula
   desc "Office for AI coding agents: Claude Code, Codex and OpenCode"
   homepage "https://isomux.com"
-  url "https://github.com/nmamano/isomux/archive/refs/tags/v2027.1.1.2.tar.gz"
-  sha256 "875d587ce3606ee3ea6bb50fd5d75beffca621704409a7101b1e97d07459eb49"
+  url "https://github.com/nmamano/isomux/archive/refs/tags/v2027.1.2.tar.gz"
+  sha256 "300851aab6826ade25d42894911f780bd87555caf25101e1665cc98431479d09"
   license "BUSL-1.1"
 
   # The release tag's commit. The office reports it with the version.
-  COMMIT = "2079292f98ce0b605752ca9008a74de48593828b".freeze
+  COMMIT = "6a402996ad5188c437c74696d9f9491cd8315c63".freeze
 
   depends_on :macos
 
